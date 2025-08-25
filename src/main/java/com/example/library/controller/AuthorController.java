@@ -1,7 +1,6 @@
 package com.example.library.controller;
 
 import com.example.library.model.Author;
-import com.example.library.model.Book;
 import com.example.library.service.AuthorService;
 import lombok.RequiredArgsConstructor;
 import org.springframework.http.HttpStatus;
